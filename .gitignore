@@ -1,4 +1,14 @@
 __pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
 *.bat
 *.vbs
 .env
+.streamlit/secrets.toml
+.venv/
+venv/
+uploaded_images/
+output/*.md
+output/*.mp3
