@@ -1,4 +1,19 @@
-streamlit
-google-genai
-pillow
-edge-tts
+# --- Giao diện ---
+streamlit>=1.32
+pillow>=10.0
+
+# --- Engine thiên văn / lịch pháp ---
+# sxtwl: lịch vạn niên + tiết khí độ chính xác thiên văn (engine tự fallback
+# sang thuật toán Meeus nếu chưa cài, nhưng nên cài để đúng tới phút)
+sxtwl>=2.0.5
+
+# --- Báo cáo / biểu đồ ---
+pandas>=2.0
+plotly>=5.18
+
+# --- AI & giọng đọc ---
+google-genai>=1.0
+edge-tts>=6.1
+
+# --- Kiểm thử ---
+pytest>=8.0
